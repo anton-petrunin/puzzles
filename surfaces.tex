@@ -788,14 +788,13 @@ Let $\gamma$ be a contractible geodesic loop in $(\mathbb{T}^2,g)$;
 in other words, its lift $\tilde\gamma$ in the universal metric cover by the plane $(\mathbb{R}^2,\tilde g)$ is a geodesic loop.
 
 We may assume that $\tilde \gamma$ is simple; so, it bounds a disc, say $D$, in $(\mathbb{R}^2,\tilde g)$.
-Let $\alpha$ be the angle of $D$ at the base of $\tilde \gamma$.
+Let $\alpha$ be the angle of $D$ at the base point of $\tilde \gamma$.
 
 If $\alpha=\pi$, then $\tilde \gamma$ is a closed geodesic in $(\mathbb{R}^2,\tilde g)$.
 Therefore, $\gamma$ is a contractible closed geodesic in $(\mathbb{T}^2,g)$.
 
-If $\alpha>\pi$ then curve-shortening flow%
-\footnote{The midpoint version of Birkhoff's curve-shortening process works equally well.}
-starting from $\tilde\gamma$ produces a closed geodesic outside of $D$, and it projects to a contractible closed geodesic in $(\mathbb{T}^2,g)$.
+If $\alpha>\pi$, then take a shortest closed curve that surrounds $\tilde \gamma$;
+it is a closed geodesic outside of $D$, and it projects to a contractible closed geodesic in $(\mathbb{T}^2,g)$.
 
 If $\alpha<\pi$, then applying the Poincaré recurrence theorem, we can perturb $\gamma$ a bit so that it remains a loop and one of its extensions almost repeats $\gamma$, making another contractible loop.
 Thus, after perturbation, we have a loop $\tilde\gamma$ in $(\mathbb{R}^2,\tilde g)$ that can be extended to one side to another point of self-intersection;
@@ -805,24 +804,28 @@ Thus, after perturbation, we have a loop $\tilde\gamma$ in $(\mathbb{R}^2,\tilde
 \includegraphics{mppics/pic-222}
 \end{figure}
 we might get a curve as in the picture.
-Let us cut $(\mathbb{R}^2,\tilde g)$ along the obtained curve; the unbounded piece is a surface with locally convex boundary.
-It remains to apply curve-shortening flow as before.
+It remains choose a shortest curve that surronds this this shape.
 \qeds
 
-This problem is extracted from the paper of Eva Glasmachers and Gerhard Knieper \cite{glasmachers-knieper}.
+This problem is extracted from the paper of Eva Glasmachers and Gerhard Knieper \cite{glasmachers-knieper},
+which is based on earlier argument of Sigurd Angenent \cite{angenent}.
+The idea can be tracedback to the work of Stefan Cohn-Vossen \cite{convossen,bangert1981}.
+The same idea is used to prove the following statement \cite{petrunin2026-tori}.
+
+\begin{pr}
+Any Riemannian metrics on the 2-torus without closed null-homotopic geodesics has a geodesic foliation.
+\end{pr}
+
+The same proof works for reversible Finsler metrics.
+In the nonreversible case, this is formally not true;
+instead of closed null-homotopic geodesics one has to take simple closed geodesics in the universal cover.
+The latter roblem was posed by Jan Philipp Schröder \cite[10.1]{schroeder-survey}; the solution indicated in \cite{petrunin2026-tori}.
 
 If the torus admits a geodesic foliation, then it has no contractible closed geodesics.
 Indeed, a lift of a geodesic in $(\mathbb{R}^2,\tilde g)$ either runs along the foliation and therefore cannot come back, or it crosses leaves of the foliation transversally always in the same direction and therefore cannot come back.
 For a torus of revolution, this observation is due to
 Y. Colin de Verdière; see \cite[7.9]{gromov-MetStr}.
 
-The following question is open \cite{petrunin-torus}.
-
-\begin{pr}
-Are there examples of Riemannian metrics on the 2-torus without closed null-homotopic geodesics and without a geodesic foliation?
-\end{pr}
-
-A Finsler version of this problem was also posed by Jan Philipp Schröder \cite[Problem 10.1]{schroeder2016}.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

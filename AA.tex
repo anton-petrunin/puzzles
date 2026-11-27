@@ -1,4 +1,61 @@
 
+
+\raggedcolumns\setlength{\multicolsep}{.5mm}
+\setlength{\columnseprule}{1pt}
+\begin{multicols}{2}
+In particular,
+\[a\ge 0\quad\Longrightarrow\quad f(a)\ge 0.\eqlbl{a>0=>b>0}\]
+
+\columnbreak
+
+By \ref{eq:f-x},
+we also get
+\[a\le 0\quad \Longrightarrow\quad f(a)\le 0.\eqlbl{a<0=>b<0}\]
+\end{multicols}
+\setlength{\columnseprule}{0pt}
+
+From above we have $x\le y$, then $f(y)-f(x)=f(y-x)\ge 0$.
+Thus $f$ is nondecreasing.
+For any rational numbers $p$ and $q$ with $p<x<q$, we have
+\[
+p=f(p)\le f(x)\le f(q)=q.
+\]
+Since the rationals are dense in $\mathbb{R}$, it follows that $f(x)=x$
+for every $x\in\mathbb{R}$.
+
+Now assume $f(a)\ne a$ for some $a\in\mathbb{R}$.
+Then there is a rational number $\tfrac{m}{n}$ that lies between $a$ and $f(a)$;
+that is,
+the numbers
+\[x\z=a-\tfrac{m}{n}\quad\text{and}\quad y=f(a)-\tfrac{m}{n}\]
+have opposite signs.
+
+By \ref{eq:m/n},
+\begin{align*}
+y+\tfrac{m}{n}&=f(a)=
+\\
+&=f(x+\tfrac{m}{n})=
+\\
+&=f(x)+f(\tfrac{m}{n})=
+\\
+&=f(x)+\tfrac{m}{n};
+\end{align*}
+that is, $f(x)=y$.
+By \ref{a>0=>b>0} and \ref{a<0=>b<0} the values $x$ and $y$ cannot have opposite signs --- a contradiction.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Moreover,
 if $f_n\:\RR^m\to\RR^m$ is a $(M,\frac1n)$-quasi-isometry
 for each $n$,
