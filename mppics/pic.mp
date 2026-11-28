@@ -1708,9 +1708,9 @@ label.top (btex $\RR^m$ etex, (0,y.b1) rotated -90 scaled 1.3);
 label.rt (btex $\RR^m$ etex, (0,y.b1) scaled 1.3);
 label.bot (btex $K_1$ etex, .5[(x.b0,0),(x.b1,0)]);
 label.bot (btex $K_2$ etex, .5[(0,y.b0),(0,y.b1)] rotated -90);
-label.rt (btex $h_1$ etex, .5[z.a0,z.a1]);
-label.top (btex $h_2$ etex, .5[z.a2,z.a3]);
-label.urt (btex $h_3$ etex, z.a5);
+whitelabel.rt (btex $h_1$ etex, .5[z.a0,z.a1]);
+whitelabel.top (btex $h_2$ etex, .5[z.a2,z.a3]);
+whitelabel.urt (btex $h_3$ etex, z.a5);
 endfig;
 
 beginfig(704)

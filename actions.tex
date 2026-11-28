@@ -106,7 +106,7 @@ The figure below shows a 5-fold covering with the diameter of the total space be
 Let $\tilde X\to X$ be the universal metric covering of a compact length-metric space $X$.
 Show that given elements $g_1,\ldots,g_n\in \pi_1 X$, there is a point $x\in \tilde X$ that minimizes the total shift
 \[s(x)=|x-g_1\cdot x|+\ldots+|x-g_n\cdot x|;\]
-here $x\mapsto g_i\cdot x$ denotes the deck transformattion of $\tilde X$ for $g_i$.
+here $x\mapsto g_i\cdot x$ denotes the deck transformation of $\tilde X$ for $g_i$.
 \end{pr}
 
 
@@ -370,7 +370,7 @@ Therefore two curves, say $\tilde\alpha_i$ and $\tilde\alpha_j$ for $i<j$,
 have the same starting point in $\tilde X$.
 
 It follows that the concatenation
-\[\beta=\gamma_1{*}\ldots{*}\gamma_i{*}\sigma_{i+1}{*}\ldots{*}\sigma_j{*}\gamma_{j+1}{*}\ldots{*}\gamma_m.\]
+\[\beta=\gamma_1{*}\ldots{*}\gamma_i{*}\sigma_{i+1}{*}\ldots{*}\sigma_j{*}\gamma_{j+1}{*}\ldots{*}\gamma_m\]
 admits a lift $\tilde\beta$ that connects $\tilde p$ to $\tilde q$ in $\tilde X$.
 Clearly, $\length \tilde\beta<\length \gamma$ --- a contradiction.
 \qeds
@@ -473,8 +473,8 @@ Note that for any $\ell\in L$ and $m \in M$, we have
 Consider the bipartite graph $\Gamma$ with the parts $L$ and $M$
 such that $\ell\in L$ is adjacent to $m \in M$ if and only if $V_\ell\cap W_m\ne\emptyset$.
 
-By $({*})$ the graph $\Gamma$ satisfies the condition of the marriage theorem \cite{hall-marriage}:
-\textit{any subset $S$ in $L$ has at least $|S|$ neighbors in $M$ and the other way around};
+By $({*})$ the graph $\Gamma$ (which is locally finite) satisfies the condition of the marriage theorem \cite{hall-marriage}:
+\textit{any finite subset $S$ in $L$ has at least $|S|$ neighbors in $M$ and the other way around};
 here $|S|$ denotes the number of elements in $S$.
 Therefore there is a bijection $f\: L\to M$ such that 
 \[V_\ell\cap W_{f(\ell)}\ne\emptyset\] for any $\ell\in L$. 
@@ -809,7 +809,7 @@ Therefore passing to the ultra-limit of $G^n$ as $n\to\infty$ we get a Hilbert s
 It remains to observe that the limit action has the required property.
 \qeds
 
-This construction is given by Chuu-Lian Terng and Gudlaugur Thorbergsson \cite{terng-thorbergsson,terng1989}.
+This construction is given by Chuu-Lian Terng and Gudlaugur Thorbergsson \cite{terng-thorbergsson}; see also \cite{terng1989}.
 The alternative solution was suggested by Alexander Lytchak.
 
 It is natural to ask what type of spaces (compact, simply-connected, Riemannian, cross out what is not needed) can be realized as a quotient of the Hilbert space by an isometric action.
@@ -826,7 +826,8 @@ where $(\beta_0,\beta_n)\in H$ and $\beta_i\in G$ if $0<i<n$.
 The following question is open.
 
 \begin{pr} Suppose $R$ is a compact simply-connected Riemannian manifold that is isometric to a quotient of the Hilbert space by a group of isometries (or more generally $R$ is the target of a Riemannian submersion from a Hilbert space).
-Is it true that $R$ is isometric to a double quotient? That is, is it true that $R$ is a quotient of a finite-dimensional Lie group $G$
-with a bi-invariant Riemannian metric by a group of isometries?
- 
+Is it true that $R$ is isometric to a double quotient?
+That is, is it true that $R=G/\!\!/H$
+for some finite-dimensional Lie group $G$
+with a bi-invariant Riemannian metric and some closed subgroup $H$ in $\times G$?
 \end{pr}
