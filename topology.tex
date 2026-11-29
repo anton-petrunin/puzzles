@@ -9,7 +9,7 @@ contains all the necessary material.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Isotopy}\label{Isotopy}
 
-Recall that an isotopy is a continuous one-parameter family of embeddings.
+Recall that an \index{isotopy}\emph{isotopy} is a continuous one-parameter family of embeddings.
 
 \begin{pr}
 Let $K_1$ and $K_2$ be homeomorphic closed subsets of the coordinate subspace $\RR^m$ in $\RR^{2\cdot m}$.
@@ -29,15 +29,15 @@ denote these maps by $f\:\RR^m\z\to \RR^m$ and $g\:\RR^m\z\to \RR^m$ respectivel
 
 {
 
-\begin{wrapfigure}{o}{56 mm}
-\vskip-4mm
+\begin{wrapfigure}[8]{o}{56 mm}
+\vskip-3mm
 \centering
 \includegraphics{mppics/pic-702}
 \end{wrapfigure}
 
 Consider homeomorphisms
 $h_1$, $h_2$, and $h_3$ of $\RR^m\times\RR^m$
-defined in the following way:
+defined as
 \begin{align*}
 h_1(x,y)&=(x,y+f(x)),
 \\
@@ -46,10 +46,11 @@ h_2(x,y)&=(x-g(y),y),
 h_3(x,y)&=(y,-x).
 \end{align*}
 
-}
-
 It remains to observe that each homeomorphism $h_i$ is isotopic to the identity map and
 \[K_2=h_3\circ h_2\circ h_1(K_1).\qedsin\]
+
+}
+
 
 This construction is due to Victor Klee \cite{klee} and it is called \emph{Klee's trick}.
 This trick is used in the five-line proof of the Jordan separation theorem by Patrick Doyle \cite{doyle};
@@ -61,12 +62,12 @@ The problem ``Monotonic homotopy'' on page \pageref{mono-homotopy} looks similar
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Immersed disks}\label{Immersed disks}
 
-Two immersions $f_1$ and $f_2$ of the disk $\DD$ into the plane will be called {}\emph{essentially different} 
+Two smooth regular immersions $f_1$ and $f_2$ of the disk $\DD$ into the plane will be called {}\emph{essentially different}
 if there is no diffeomorphism $h\:\DD\z\to \DD$ such that
 $f_1=f_2\circ h$.
 
 \begin{pr} 
-Construct two essentially different smooth immersions of the disk 
+Construct two essentially different smooth regular immersions of the disk
 into the plane that coincide near the boundary. 
 \end{pr}
 
@@ -157,7 +158,7 @@ that admits a weak homotopy equivalence  $K\to F$.
 \subsection*{Dense homeomorphism\easy}\label{Dense homeomorphism}
 
 \begin{pr}
-Denote by $\mathcal{H}$ the set of all orientation preserving homeomorphisms $\mathbb {S}^2\z\to\mathbb {S}^2$
+Denote by $\mathcal{H}$ the set of all orientation-preserving homeomorphisms $\mathbb {S}^2\z\to\mathbb {S}^2$
 equipped with the $C^0$-metric.
 Show that there is a homeomorphism $h\in \mathcal{H}$ such that its conjugates $a\circ h\circ a^{-1}$ for all $a\in\mathcal{H}$ form a dense set in $\mathcal{H}$.
  
@@ -175,7 +176,7 @@ that is, there is an injective continuous map $\beta\:[0,1]\z\to X$
 such that $\beta(0)=p$ and $\beta(1)=q$.
 \end{pr}
 
-(This statement might look obvious, but the proof is not so simple.)
+Recall that a statement might be obvious only if you know its proof.
 
 \subsection*{Path on a surface\easy}
 \label{Path on a surface}
@@ -228,7 +229,7 @@ It is a good exercise to count the essentially different disks in the second exa
 \includegraphics{mppics/pic-708}
 \end{wrapfigure}
 
-The discovery of such examples is generally attributed to John Milnor, who published it much later in his collected papers \cite{milnor2007}.
+Such examples were discoved by John Milnor, who published the statement much later in his collected papers \cite{milnor2007}.
 
 An easier problem would be to construct two essentially different immersions of annuli with the same boundary curves; a solution is shown in the picture \cite[for more details and references see][]{eppstein-mumford}.
 
@@ -238,7 +239,7 @@ An easier problem would be to construct two essentially different immersions of 
 \parbf{Positive Dehn twist.}
 Consider the universal covering 
 $f\:\tilde\Sigma\z\to\Sigma$.
-The surface $\tilde \Sigma$ has a boundary and it comes with the orientation induced from $\Sigma$.
+The surface $\tilde \Sigma$ has a boundary and it comes with the orientation induced from~$\Sigma$.
 
 
 
@@ -252,7 +253,7 @@ if $z\succ y$ or $z=y$.
 {
 
 \begin{wrapfigure}{o}{27 mm}
-\vskip-0mm
+\vskip-4mm
 \centering
 \includegraphics{mppics/pic-710}
 \end{wrapfigure}
@@ -276,12 +277,18 @@ and it survives under compositions of maps.
 
 \medskip
 
-If $\Sigma$ is not an annulus,
-then by the uniformization theorem we can assume that $\Sigma$ has a  hyperbolic metric with strictly convex boundary;
-the lifted metric on $\tilde\Sigma$ has the same properties.
+Note that $\Sigma$ has a  hyperbolic metric with strictly convex boundary;
+if $\Sigma$ is not an annulus, then it follows by the uniformization theorem and for the annulus it is easy.
+The lifted metric on $\tilde\Sigma$ has the same properties.
 Furthermore, we can assume that (1) $\gamma$ is a closed geodesic,
 (2) the parametrization $\iota\:\RR/\ZZ\z\times (0,1)\to U_\gamma$ from the definition of Dehn twist is rotationally symmetric 
 and (3) for any $u\in \RR/\ZZ$ the arc $\iota(u\times (0,1))$ is a geodesic perpendicular to~$\gamma$. 
+
+\begin{figure}[!ht]
+\vskip0mm
+\centering
+\includegraphics{mppics/pic-712}
+\end{figure}
 
 Consider the polar coordinates $(\phi,\rho)$ on $\tilde\Sigma$ with the origin at~$x_0$;
 since $x_0$ lies on the boundary, the angle coordinate $\phi$ is defined in $[0,\pi]$. 
@@ -290,17 +297,11 @@ By construction of the Dehn twist, we get
 for any $x\in\partial \tilde\Sigma\setminus\{x_0\}$,
 and if the geodesic $[x_0x]$ crosses $f^{-1}(\gamma)$, then
 \[\phi(x)> \phi\circ\tilde h(x).\]
-In particular, if $x$ lies on the boundary then $\tilde h(x)$ cannot lie on the left of the geodesic $[x_0x]$; hence the claim $({*})$ follows.
+In particular, if $x$ lies on the boundary then $\tilde h(x)$ cannot lie on the left of the geodesic $[x_0x]$; hence the claim $({*})$ follows.\qeds
 
-\begin{figure}[!ht]
-\vskip0mm
-\centering
-\includegraphics{mppics/pic-712}
-\end{figure}
 
-If $\Sigma$ is an annulus, then the same argument works except we have to choose a flat metric on $\Sigma$.
-In this case, $\tilde \Sigma$ is a strip between two parallel lines in the plane, see the diagram.
-\qeds
+
+
 
 Note that if the surface has an empty boundary, then the answer is different:
 
@@ -396,6 +397,14 @@ It should be an old puzzle;
 I learned it from Maria Goluzina around 1988.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{wrapfigure}{o}{41 mm}
+\vskip-0mm
+\centering
+\includegraphics{mppics/pic-717}
+\vskip0mm
+\end{wrapfigure}
+
 \parbf{Homeomorphism of a cube.}
 Let us extend the homeomorphism $h$ to $\RR^m$ by reflecting the cube across its facets.
 We get a homeomorphism $\tilde h\:\RR^m\to\RR^m$ such that $\tilde h(x)=h(x)$ for any $x\in\square$ and 
@@ -404,9 +413,7 @@ where $\gamma$ is any reflection with respect to the facets of the cube.
 
 Without loss of generality, we may assume that the cube $\square$ is inscribed in the unit sphere centered at the origin of $\RR^m$.
 In this case, $\tilde h$ has \index{displacement}\emph{displacement} at most $2$;
-that is, 
-\[|\tilde h(x)-x|\le 2\]
-for any $x\in\RR^m$.
+that is, $|\tilde h(x)-x|\le 2$ for any $x\in\RR^m$.
 
 Choose a smooth increasing function $\phi\:\RR_{\ge 0} \to\RR$ such that
 $\phi(r)\z=r$
@@ -415,17 +422,7 @@ for $r\le 1$ and $\phi(r)\to 2$ as $r\to\infty$.
 Equip $\RR^m$ with polar coordinates $(u,r)$, 
 where $u\in\mathbb{S}^{m-1}$, $r\z\ge 0$.
 Consider a homeomorphism $\Phi$ from $\RR^m$ to an open ball of radius $2$
-defined by 
-\[\Phi(u,r)\z=(u,\phi(r)).\]
-
-
-
-\begin{wrapfigure}{o}{41 mm}
-\vskip-0mm
-\centering
-\includegraphics{mppics/pic-717}
-\vskip0mm
-\end{wrapfigure}
+defined by $\Phi(u,r)\z=(u,\phi(r))$.
 
 Set 
 \[
@@ -453,7 +450,7 @@ coincides with the identity on the absolute and therefore the last ``shrinking''
 Moreover, 
 if the original homeomorphism is bi-Lipschitz,
 then the Sullivan construction produces a bi-Lipschitz homeomorphism ---
-this is its main advantage.
+this is its true advantage.
 
 
   
@@ -515,8 +512,7 @@ Show that any homeomorphism of the plane with compact support is a commutator of
 Let us mention the following seemingly obvious but nontrivial statement that was conjectured by François Béguin, Sylvain Crovisier, and Frederic Le Roux \cite{rox} and proved by Daniel Dore and Andrew Hanlon \cite{dore-hanlon}, and by Sobhan Seyfaddini \cite{seyfaddini}.
 
 \begin{pr}
-Given $\eps>0$, there is $\delta>0$ such that 
-\[\Omega\cap h(\Omega)\ne\emptyset\]
+Given $\eps>0$, there is $\delta>0$ such that $\Omega\cap h(\Omega)\ne\emptyset$
 for any topological disk $\Omega\subset \mathbb{S}^2$ with area at least $\eps$
 and 
 any area-preserving homeomorphism $h\:\mathbb{S}^2\to\mathbb{S}^2$ with displacement at most $\delta$;
@@ -600,7 +596,7 @@ Since $V_t(p)=0$ for any $t$, we have $\alpha_1(0)\z=p$.
 That is, the path $\alpha_1$ runs from $p$ to $q$.
 
 It remains to show that $\alpha_1$ is homotopic to $\alpha*\beta$ relative to the ends.
-Set $\alpha_\tau=\Phi^\tau\circ\alpha$ and denote by  $\beta_\tau$ the path running along $\beta$ from $\beta(\tau)$ to $q$;
+Set $\alpha_\tau=\Phi^\tau\circ\alpha$ and denote by  $\beta_\tau$ the path running along $\beta$ from $\beta(\tau)$ to~$q$;
 that is, 
 \[\beta_\tau(t)=\beta(\tau+(1-\tau)\cdot t).\]
 The concatenation $\alpha_\tau*\beta_\tau$ provides a homotopy from $\alpha*\beta$ to $\alpha_1*\beta_1$. 
