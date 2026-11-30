@@ -140,7 +140,7 @@ that is, a plane cannot cut all the edges coming from one of the interior vertic
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Coherent triangulation\easy}\label{Coherent triangulation} 
 
-A triangulation of a convex polygon is called coherent if there is a convex function that is linear on each triangle and changes its gradient on every interior edge of the triangulation.
+A triangulation of a convex polygon is called \index{coherent triangulation}\emph{coherent} if there is a convex function that is linear on each triangle and changes its gradient on every interior edge of the triangulation.
 
 \begin{pr}
 Find a non-coherent triangulation of a triangle.
@@ -263,7 +263,7 @@ Let us map $x$ to the point with polar coordinates $(\rho(x),\theta(x))$ in the 
 Note that for each triangle $\triangle$, the constructed map $\triangle\to\RR^2$ is piecewise distance-preserving.
 It is straightforward to check that these maps agree on the common sides of the triangles.
 
-If an edge $[vw]$ in the triangulation is not a side of a triangle, then map it to $\RR^2$ via $x\mapsto (\min\{\,|v-x|,|w-x|\,\},0)$; this finishes the construction.
+If an edge $[vw]$ in the triangulation is not a side of a triangle, then map it to $\RR^2$ via $x\mapsto (\min\{\,|v-x|,|w-x|\,\},0)$.
 \qeds
 
 This construction was given by Victor Zalgaller \cite{zalgaller-polyhedra}.
@@ -285,7 +285,7 @@ such that $f(a_i)=b_i$ for each $i$.
 Assume that the problem is already solved for $n<m$;
 let us do the case $n=m$.
 By assumption, 
-there is a piecewise linear length-preserving map $f\:\RR^2\to\RR^2$
+there is a piecewise distance-preserving map $f\:\RR^2\to\RR^2$
 such that $f(a_i)=b_i$ for each $i>1$.
 
 Consider the set 
@@ -346,7 +346,7 @@ and rediscovered by Arseniy Akopyan and Alexey Tarasov [see \ncite{brehm}, \ncit
 
 \parbf{Closed polyhedral surface.}
 An example can be constructed by drilling a polyhedral cave in your favorite convex polyhedron.
-On the diagram, you see the result of this construction for the octahedron.
+In the picture, you see the result of this construction for the octahedron.
 
 \medskip
 
@@ -370,8 +370,8 @@ The problem was suggested by Jaros{\l}aw K\k{e}dra.
 \includegraphics{asy/kedra-torus}
 \end{wrapfigure}
 
-The given construction above produces a surface of genus at least 3.
-Another example shown on the diagram is isometric to a flat torus.
+Our construction produces a surface of genus at least 3.
+Another example shown in the picture is isometric to a flat torus.
 It is a bent version of the so-called \index{Schwarz boot}\emph{Schwarz boot} \cite{schwarz1890definition}.
 It is made by joining a few identical cylinders, each made from six triangles.
 
@@ -390,22 +390,32 @@ Construct a polyhedral metric on the 3-sphere such that the total angle around a
 A solution can be built using the construction of Joel Hass \cite{hass}.
 Another solution was given by Karim Adiprasito \cite{adiprasito};
 he proved that an example can be found among spaces that admit a cubulation into unit cubes.
-One can also show that it is impossible to find such an example by starting with a doubled cube (as well as other simple polyhedral metrics on the sphere) and passing to coverings branching along unknots a finite number of times.
+At an attemt to solve this problem, I made the following observation.
+
+\begin{pr} One cannot obtain an exmple to Bowditch's problem starting with a doubled cube and passing to coverings branching along unknots a finite number of times.
+\end{pr}
+
+To prove this, pass to the univeral cover of the doubling  that is double-branging arond the 1-skeliton.
+Show that the obtained cover is infinte, and this property survives at each branching cover around an unknot.
+After proper modification the same argument works for doubling of any convex polyhedron
+(doubling of nonconves polyhedron might lead to example).
+
+
+
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\begin{wrapfigure}{r}{43 mm}
-\vskip0mm
-\centering
-\includegraphics{mppics/pic-806}
-\vskip4mm
-\includegraphics{asy/tent}
-\end{wrapfigure}
 
 \parbf{Minimal polyhedral disk.}
 Arguing by contradiction, 
 assume that a polyhedral disk $\Sigma$ minimizing the area is not saddle;
 that is, there is an interior vertex $v$ of $\Sigma$ such that all the edges from $v$ can be cut with a plane.
+
+\begin{wrapfigure}[6]{o}{43 mm}
+\vskip-6mm
+\centering
+\includegraphics{mppics/pic-806}
+\end{wrapfigure}
 
 Note that we can move $v$ in such a way that the lengths of all its edges decrease.
 
@@ -419,29 +429,35 @@ leads to a polyhedral surface with a smaller area.
 That is, $\Sigma$ is not area-minimizing --- a contradiction.
 \qeds
 
+\begin{wrapfigure}{r}{43 mm}
+\vskip-5mm
+\centering
+\includegraphics{asy/tent}
+\end{wrapfigure}
+
 For a general polyhedral surface, a deformation decreasing the lengths of all edges may not decrease the area.
 Moreover, the surface that minimizes the area among all surfaces with a fixed  triangulation might not be saddle;
-the symmetric tent shown on the diagram provides an example [see \ncite{petrunin-monthly} for more details].
+the symmetric tent shown in the picture provides an example [see \ncite{petrunin-monthly} for more details].
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \parbf{Coherent triangulation.} 
-An example is shown on the diagram.
+An example is shown in the picture.
 The triangulation of the triangle $[x'y'z']$ has a homothetic triangle $[xyz]$ and the edges
 $[xx']$, $[yy']$, $[zz']$, 
 $[yx']$, $[zy']$, $[xz']$.
 
 \medskip
 
-\begin{wrapfigure}{r}{33 mm}
+Assume this triangulation is coherent;
+let $f$ be the corresponding piecewise linear convex function.
+Without loss of generality, we can assume that $f$ vanishes on the boundary of the big triangle.
+
+\begin{wrapfigure}{o}{33 mm}
 \vskip0mm
 \centering
 \includegraphics{mppics/pic-808}
 \end{wrapfigure}
-
-Assume this triangulation is coherent;
-let $f$ be the corresponding piecewise linear convex function.
-Without loss of generality, we can assume that $f$ vanishes on the boundary of the big triangle.
 
 From the convexity of $f$ at the edges $[x'y]$,  $[y'z]$, and $[z'x]$, we get 
 \[f(x)>f(y)>f(z)>f(x)\]
@@ -459,18 +475,22 @@ The given example is closely related to the so-called \index{Schönhardt polyhed
 An example can be found among flat orbifolds;
 in other words, the required polyhedral space can be chosen to be a quotient of $\mathbb{R}^3$ by a crystallographic action.
 
-\begin{wrapfigure}{r}{23 mm}
-\vskip-4mm
+{
+
+\begin{wrapfigure}{o}{23 mm}
+\vskip-5mm
 \centering
 \includegraphics{asy/P213}
 \end{wrapfigure}
 
 \medskip
 
-Consider the action on $\mathbb{R}^3$ generated by order-3 rotations around two diagonals of the cubes shown on the diagram.
+Consider the action on $\mathbb{R}^3$ generated by order-3 rotations around two diagonals of the cubes shown in the picture.
 Note that this action is crystallographic,
 and it preserves the cubical grid.
 Therefore the quotient of $\mathbb{R}^3$ by this action, say $P$, is a compact polyhedral space.
+
+}
 
 For the described action,
 the isotropy group of any point is either trivial or has order 3.
@@ -496,7 +516,7 @@ In particular, this covering is \emph{not} simply-connected.
 Therefore $P_s$ is \emph{not} a trivial knot;
 it is, in fact, the figure-eight knot.
 
-\begin{wrapfigure}{r}{23 mm}
+\begin{wrapfigure}{o}{23 mm}
 \vskip-4mm
 \centering
 \includegraphics{asy/thurston-cube}
@@ -566,7 +586,7 @@ Assume that $\gamma_i$ passes thru $z_7$.
 Then by $({*})$, one of the two angles cut by $\gamma_i$ at $z_7$ is $\pi$.
 It follows that one can push $\gamma_i$ aside so that it no longer passes thru $z_7$, but remains a closed geodesic with the same length.
 
-\begin{wrapfigure}{r}{33 mm}
+\begin{wrapfigure}{o}{33 mm}
 \vskip0mm
 \centering
 \includegraphics{mppics/pic-810}
@@ -608,7 +628,7 @@ and John Sullivan \cite{izmestiev-rote-springborn-kusner}.
 
 {
 
-\begin{wrapfigure}{r}{20 mm}
+\begin{wrapfigure}{o}{20 mm}
 \vskip-5mm
 \centering
 \includegraphics{mppics/pic-812}
@@ -635,7 +655,7 @@ It turns out that for almost any sequence $v_3,v_4,\ldots$ satisfying $({*}{*})$
 discussed in the problem is the only exception; see \cite{jendrol-jucovich,izmestiev-rote-springborn-kusner}.
 
 The following problem is harder. 
-Recall that the curvature of a point $s$ in a polyhedral surface is defined as $2\cdot\pi-\theta$, where $\theta$ denotes the total angle around~$s$.
+Recall that the \emph{curvature} of a point $s$ in a polyhedral surface is defined as $2\cdot\pi-\theta$, where $\theta$ denotes the total angle around~$s$.
 Note that all regular points in a polyhedral surface have zero curvature.
 
 \begin{pr}
@@ -654,7 +674,7 @@ it assigns an element of the double covering of $\SO(3)$ (which is $\SU(2)\z=\ma
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \parbf{No simple geodesics.}
-The curvature of a vertex on the surface of a convex polyhedron
+Recall that the \emph{curvature} of a vertex on the surface of a convex polyhedron
 is defined as $2\cdot\pi-\theta$, where $\theta$ is the total angle around the vertex.
 
 By the Gauss--Bonnet formula, a simple closed geodesic cuts the surface into two disks each with total curvature $2\cdot\pi$.
