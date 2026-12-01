@@ -1222,16 +1222,16 @@ save p,q;
 path p[];
 path q[];
 
-p[1]=circle((1/1,0)*u,u/1);
-q[1]=circle((-1/1,0)*u,u/1);
-draw p[1] yscaled .5;
-draw q[1] yscaled .5;
-draw ((support.lft(p[1],z.www)--z.www--support.rt(p[1],z.www))) yscaled .5;
-draw ((support.rt(q[1],z.q)--z.q--support.lft(q[1],z.q))) yscaled .5;
+p[0]=circle((1/1,0)*u,u/1);
+q[0]=circle((-1/1,0)*u,u/1);
+draw p[0] yscaled .5;
+draw q[0] yscaled .5;
+draw ((support.lft(p[0],z.www)--z.www--support.rt(p[0],z.www))) yscaled .5;
+draw ((support.rt(q[0],z.q)--z.q--support.lft(q[0],z.q))) yscaled .5;
 
-for i=2 step 1 until 100:
-p[i]=circle((1/i,0)*u,u/i);
-q[i]=circle((-1/i,0)*u,u/i);
+for i=1 step 1 until 10:
+p[i]=circle((1/(2**i),0)*u,u/(2**i));
+q[i]=circle((-1/(2**i),0)*u,u/(2**i));
 draw p[i] yscaled .5;
 draw q[i] yscaled .5;
 draw ((z.www--support(p[i],z.www)) cutbefore p[i-1]) yscaled .5;
@@ -2020,7 +2020,7 @@ for i=-n step 2 until n:
 ..unitvector(j,i)*(2-sqrt(2)/abs(j,i))*u
 endfor
 ..
-(0,2)*u penhair;
+(0,2)*u withpen pencircle scaled (0.2mm/j);
 endfor
 );
 
@@ -2378,6 +2378,8 @@ draw ddline(z.x,z.b)(0,1);
 draw (ddline(z.x,z.a)(0,.5)) reflectedabout(z.b,z.b+z.db) dashed evenly;
 draw (ddline(z.x,z.b)(0,1)) reflectedabout (z.a,z.a+z.da) dashed evenly;
 
+clip currentpicture to (-5,-5)*u--(-5,2.3)*u--(5,2.3)*u--(5,-5)*u--cycle;
+
 whitelabel (btex $W_0$ etex, z0);
 label (btex $W_i$ etex, z0 reflectedabout(z.b,z.b+z.db));
 label (btex $W_j$ etex, z0 reflectedabout(z.a,z.a+z.da));
@@ -2388,7 +2390,7 @@ endfig;
 beginfig(905)
 save u,p;
 path p[];
-u:=.7cm;
+u:=.6cm;
 
 z0=(1,0)*u;
 z1=z0 rotated (1*360/5);

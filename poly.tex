@@ -390,13 +390,15 @@ Construct a polyhedral metric on the 3-sphere such that the total angle around a
 A solution can be built using the construction of Joel Hass \cite{hass}.
 Another solution was given by Karim Adiprasito \cite{adiprasito};
 he proved that an example can be found among spaces that admit a cubulation into unit cubes.
-At an attemt to solve this problem, I made the following observation.
+At an attemt to construct such example, I arrived to the following puzzle.
 
-\begin{pr} One cannot obtain an exmple to Bowditch's problem starting with a doubled cube and passing to coverings branching along unknots a finite number of times.
+\begin{pr} Show that starting with a doubled cube and passing to coverings branching along a polygonal unknots a finite number of times one always get a polyhedral space with total angle $\pi$ around one of its edges.
 \end{pr}
 
-To prove this, pass to the univeral cover of the doubling  that is double-branging arond the 1-skeliton.
-Show that the obtained cover is infinte, and this property survives at each branching cover around an unknot.
+At each stage mark the edges of total angle $\pi$.
+If at least four marked edges meet at a vertex, show that this persists.
+Otherwise give each marked edge orbifold order two.
+Note that the universal orbifold cover of the doubled cube is $\RR^3$ and work backwards from the first stage with finite orbifold fundamental group.
 After proper modification the same argument works for doubling of any convex polyhedron
 (doubling of nonconves polyhedron might lead to example).
 
@@ -411,8 +413,8 @@ Arguing by contradiction,
 assume that a polyhedral disk $\Sigma$ minimizing the area is not saddle;
 that is, there is an interior vertex $v$ of $\Sigma$ such that all the edges from $v$ can be cut with a plane.
 
-\begin{wrapfigure}[6]{o}{43 mm}
-\vskip-6mm
+\begin{wrapfigure}[5]{o}{43 mm}
+\vskip-7mm
 \centering
 \includegraphics{mppics/pic-806}
 \end{wrapfigure}
@@ -475,13 +477,6 @@ The given example is closely related to the so-called \index{Schönhardt polyhed
 An example can be found among flat orbifolds;
 in other words, the required polyhedral space can be chosen to be a quotient of $\mathbb{R}^3$ by a crystallographic action.
 
-{
-
-\begin{wrapfigure}{o}{23 mm}
-\vskip-5mm
-\centering
-\includegraphics{asy/P213}
-\end{wrapfigure}
 
 \medskip
 
@@ -490,7 +485,12 @@ Note that this action is crystallographic,
 and it preserves the cubical grid.
 Therefore the quotient of $\mathbb{R}^3$ by this action, say $P$, is a compact polyhedral space.
 
-}
+
+\begin{wrapfigure}{o}{23 mm}
+\vskip-0mm
+\centering
+\includegraphics{asy/P213}
+\end{wrapfigure}
 
 For the described action,
 the isotropy group of any point is either trivial or has order 3.

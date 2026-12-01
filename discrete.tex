@@ -17,7 +17,7 @@ Prove that there is an isotopy of $\mathcal{C}$ that moves all of them into grea
 For each circle in $\mathcal{C}$, consider the plane containing it.
 Note that the circles are linked 
 if and only if 
-the corresponding planes intersect at a single point inside the unit sphere $\mathbb{S}^3\subset \RR^4$.
+the corresponding planes intersect at a single point in the open 4-ball bounded by the sphere.
 
 Consider the collection of circles formed by the intersections of the planes with the sphere of radius $R\ge 1$.
 Rescale the sphere and pass to the limit as $R\to\infty$.  
@@ -187,7 +187,7 @@ A polyhedron is called {}\emph{right-angled} if all its dihedral angles are righ
 Show that in all sufficiently large dimensions, there is no compact convex hyperbolic right-angled polyhedron. 
 \end{pr}
 
-Here is a summary of the Dehn--Sommerville equations that can help.
+Below is a summary of the \index{Dehn--Sommerville equations}\emph{Dehn--Sommerville equations} that can help.
 
 Let $P$ be an $m$-dimensional Euclidean \index{simple polyhedron}\emph{simple} convex polyhedron;
 that is, exactly $m$ facets meet at each vertex of $P$.
@@ -213,7 +213,7 @@ that is,
 \[h_k=h_{m-k}\quad\text{for all}\quad k.
 \leqno({*})\]
 
-The identities $({*})$ for all $k$ are called the Dehn--Sommerville equations.
+The identities $({*})$ are called the Dehn--Sommerville equations.
 They give a complete list of linear relations for $h$-vectors (and therefore $f$-vectors) of simple polyhedrons.
 For more on the subject, see \cite[Chapter 9]{gruenbaum}.
 
@@ -266,7 +266,7 @@ with dimensions $a'$, $b'$ and~$c'$.
 If $\Pi\subset \Pi'$,
 then $v_{\Pi} (r)\le v_{\Pi'}(r)$ for any $r$.
 For $r\to\infty$, these inequalities imply
-\[a+b+c\le a'+b'+c'.\qedsin\]
+$a+b+c\le a'+b'+c'$.\qeds
 
 \parit{Alternative proof.}
 Note that the average length of the projection of $\Pi$ to a line is
@@ -309,7 +309,7 @@ Applying $\phi$ to each coordinate,
 we get a 1-Lipschitz diffeomorphism from $\RR^n$ to the interior of $Q$ that pushes the measure with the Gauss density 
 $\rho(x_1,\ldots,x_n)=e^{-\pi (x_1^2+\ldots+x_n^2)}$ to the Lebesgue measure on $Q$.
 
-Note that the inverse image $\Pi'=\phi^{-1}(\Pi)$ is a symmetric $k$-surface in~$\RR^n$.
+The inverse image $\Pi'=\phi^{-1}(\Pi)$ is a symmetric $k$-surface in~$\RR^n$.
 Observe that the area of $\Pi\cap Q$ cannot be smaller than the $\rho$-weighted $k$-area of $\Pi'$.
 Moreover, we have equality for coordinate $k$-planes.
 
@@ -324,7 +324,7 @@ and solved by Jeffrey Vaaler \cite{vaaler}.
 The presented solution was found by Arseniy Akopyan, Alfredo Hubard, and Roman Karasev \cite{akopyan-hubard-karasev};
 note that it proves the following more general statement:
 \textit{If $f\:Q \to \RR^{n-k}$ is an odd continuous map, such that $Z = f^{-1}\{0\}$ is smooth $k$-surface, then the $k$-area of $Z$ is at least 1.}
-The map $\RR^n\to Q$ was first used by Gilles Pisier \cite[p. 182]{pisier}.
+The described map $\RR^n\to Q$ was first used by Gilles Pisier \cite[p. 182]{pisier}.
 
 
 
@@ -340,7 +340,7 @@ Indeed, the set of equations of degree $d$ that correspond to singular curves ha
 It follows that the set of equations of degree $d$ that correspond to regular curves is connected.
 Therefore, one can construct an isotopy from one regular curve to any other by changing continuously the parameters of the equations.
 
-In particular, it follows that all regular complex algebraic curves of degree $d$ in $\CP^2$ have the same genus,
+It follows that all regular complex algebraic curves of degree $d$ in $\CP^2$ have the same genus,
 denote it by $g$.
 Perturbing a singular curve formed by $d$ lines in $\CP^2$,
 we can see that 
@@ -384,8 +384,7 @@ Subdivide the plane into three everywhere dense sets $A$, $B$, and $C$ such that
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \parbf{Balls without gaps.} 
-Assume the mass of each ball is proportional to its radius.
-Denote by $z$  the center of mass of the balls.
+Denote by $z$  the center of mass of the balls, assuming that mass of each ball is proportional to its radius.
 It is sufficient to show the following.
 \begin{cl}{$({*})$}
 The ball $B(z,r)$ contains all $B_1,\ldots,B_n$.
@@ -472,18 +471,18 @@ Let $B_1,\ldots, B_n$ be copies of the ball $B$ that touch $B$ and don't have co
 For each $B_i$ consider the vector $v_i$ from the center of $B$ to the center of $B_i$.
 Note that $\measuredangle(v_i,v_j)\ge \tfrac\pi3$ if $i\ne j$.
 
-For each $i$,
-consider the supporting hyperplane $\Pi_i$
-of $W_0$
-with the outer normal vector $v_i$.
-Denote by $W_i$ the reflection of $W_0$ with respect to $\Pi_i$.
-
 \begin{wrapfigure}{o}{43 mm}
 \vskip-0mm
 \centering
 \includegraphics{mppics/pic-903}
 \vskip-2mm
 \end{wrapfigure}
+
+For each $i$,
+consider the supporting hyperplane $\Pi_i$
+of $W_0$
+with the outer normal vector $v_i$.
+Denote by $W_i$ the reflection of $W_0$ with respect to $\Pi_i$.
 
 Note that $W_i$ and $W_j$ have no common interior points if $i\ne j$;
 the latter gives the needed inequality.
@@ -494,8 +493,15 @@ Charles Halberg,
 Eugene Levin, 
 and Ernst Straus 
 \cite{halberg-levin-straus}.
-It is not known if the same inequality holds for the orientation-preserving version of the kissing number.
 
+Similar questions can be asked for a subgroup of motions; for example,
+parallel translations
+or orientation-preserving motions.
+For $n$-ball, all these kissing numbers are the same;
+they are known for $n=1$, $2$, $3$, $4$, $8$, and $24$.
+In dimenions $8$ and $24$ the configurations are unique and stable%; see \cite[Theorem 22]{bannai-sloane} and
+\cite[Theorems 3 and 4]{boroczky-glazyrin}.
+It leaves a hope to find examples braking correspoding inequalities in these two dimensions by perturbing the ball.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -602,13 +608,14 @@ Show the same for the surface of the $n$-dimensional cube, $n\ge 4$.
 Show the same for the surface of the regular tetrahedron, octahedron, and icosahedron.
 \end{pr}
 
+
 For the dodecahedron such loops exist;
-\begin{figure}[!ht]
+a development of one example is in the picture.
+\begin{figure}[!h]
 \vskip0mm
 \centering
 \includegraphics{mppics/pic-905}
 \end{figure}
-a development of one example is in the picture.
 Vertices of an inscribed tetrahedron are circled.
 A classification of all such loops was obtained by Jayadev S. Athreya, David Aulicino, and W. Patrick Hooper \cite{athreya-aulicino-hooper}.
 
