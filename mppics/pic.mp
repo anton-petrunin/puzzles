@@ -52,6 +52,38 @@ draw ((1,0)*u{down}..(1+m,-m)*u..{left}(1,0)*u) shifted ((3,0)*u) withcolor 1;
 
 endfig;
 
+beginfig(6);
+save u, m, n, p;
+path p[];
+u:=.7cm;
+m:=.45;
+n:=.5;
+
+
+p0=(0,0)*u--(0,1)*u--(1,1)*u--(1,0)*u--cycle;
+
+p1= p0 shifted ((3,0)*u);
+
+pickup pencircle scaled 2pt;
+linecap:=rounded;
+
+fill p0 withcolor 0;
+fill p1 withcolor 0;
+draw p0 withcolor 0;
+draw p1 withcolor 0;
+
+draw (0,0)*u--(-n,-n)*u withcolor 0;
+draw (1,0)*u--(1+n,-n)*u withcolor 0;
+draw ((0,0)*u--(-n,-n)*u) shifted ((3,0)*u) withcolor 0;
+draw ((1,1)*u--(1+n,1+n)*u) shifted ((3,0)*u) withcolor 0;
+
+draw (0,1)*u{up}..(-m,1+m)*u..{right}(0,1)*u withcolor 0;
+draw (1,1)*u{right}..(1+m,1+m)*u..{down}(1,1)*u withcolor 0;
+draw ((0,1)*u{up}..(-m,1+m)*u..{right}(0,1)*u) shifted ((3,0)*u) withcolor 0;
+draw ((1,0)*u{down}..(1+m,-m)*u..{left}(1,0)*u) shifted ((3,0)*u) withcolor 0;
+
+endfig;
+
 beginfig(10);
 save u, p;
 path p[];
