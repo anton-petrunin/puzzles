@@ -67,6 +67,7 @@ mppics/pic-612.mps
 mppics/pic-614.mps
 mppics/pic-616.mps
 topology.tex
+mppics/pic-6.mps
 mppics/pic-702.mps
 mppics/pic-704.mps
 mppics/pic-706.mps
