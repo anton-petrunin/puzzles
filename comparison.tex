@@ -1356,23 +1356,23 @@ and Shing-Tung Yau \cite{calabi,yau-ricci}.
 
 \parbf{Two balls.}
 We can assume that $m\ge 2$; otherwise the statement is trivial.
-Furthermore, we can assume that $|p-q|_M\le R+r$; the remaining case then will follow from the Bishop--Gromov inequality.
-In particular, the boundaries $\partial B(\tilde p,R)_{\RR^m}$ and $\partial B(\tilde q,r)_{\RR^m}$ intersect along an $(m-2)$-dimensional sphere $\tilde S$ (possibly degenerate to a point).
+Furthermore, we can assume that $|R-r|\le |p-q|_M\le R+r$; the remaining cases then will follow from the Bishop--Gromov inequality.
+In other words, the boundaries $\partial B(\tilde p,R)_{\RR^m}$ and $\partial B(\tilde q,r)_{\RR^m}$ intersect along an $(m-2)$-dimensional sphere $\tilde S$ (possibly degenerate to a point).
 
-Suppose $\tilde p_t$ divides the line segment $[\tilde p\tilde q]_{\RR^m}$ in ratio $t:(1-t)$.
+Suppose $\tilde p_t$ divides the line segment $[\tilde p\tilde q]_{\RR^m}$ in the ratio $t:(1-t)$.
 Similarly, let $p_t$ divide a minimizing geodesic $[pq]_M$ in the same ratio.
 Let $R_t$ be the distance from $\tilde p_t$ to $\tilde S$;
-so $R_0=R$ and $R_1=r$
+so $R_0=R$ and $R_1=r$.
 Show and use that
 \[
-\frac d{dt}\vol[B(p,R)_M\setminus B(p_t,R_t)_M
+\frac d{dt}\vol[B(p,R)_M\setminus B(p_t,R_t)_M]
 \le
-\frac d{dt}\vol[B(\tilde p,R)_{\RR^m}\setminus B(\tilde q,r)_{\RR^m}]
+\frac d{dt}\vol[B(\tilde p,R)_{\RR^m}\setminus B(\tilde p_t,R_t)_{\RR^m}]
 \]
 almost everywhere.
 \qeds
 
-The problem raised from a discussion with AI (GPT-6.3 Astra), and
+The problem arose from from a discussion with AI (GPT-6.3 Astra), and
 it is inspired by a claim of Guoyi Xu \cite[Lemma 2.1]{xu2026}.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
