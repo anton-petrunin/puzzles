@@ -380,6 +380,22 @@ for all sufficiently large $r$.
 \end{pr}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection*{Two balls}
+\label{Two balls}
+
+\begin{pr}
+Let $M$ be a complete $m$-dimensional Riemannian manifold with nonnegative Ricci curvature.
+Suppose $p,q\in M$ and $\tilde p,\tilde q\in\RR^m$ are such that
+$|p-q|_M\z=|\tilde p-\tilde q|$.
+Show that
+\[\vol[B(p,R)_M\setminus B(q,r)_M]
+\le
+\vol[B(\tilde p,R)_{\RR^m}\setminus B(\tilde q,r)_{\RR^m}]\]
+for any $R,r>0$.
+\end{pr}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection*{Flat coordinate planes}
 \label{Flat coordinate planes}
 
@@ -1309,10 +1325,6 @@ The solution admits a straightforward generalization which implies that if an $m
 
 Another solution can be built on the almost splitting theorem proved by  Jeff Cheeger and Tobias Colding \cite{cheeger-colding}.
 
-
-
-
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{wrapfigure}{r}{35 mm}
 \vskip-5mm
@@ -1340,7 +1352,28 @@ The latter was proved independently
 by Eugenio Calabi 
 and Shing-Tung Yau \cite{calabi,yau-ricci}.
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+\parbf{Two balls.}
+We can assume that $m\ge 2$; otherwise the statement is trivial.
+Furthermore, we can assume that $|p-q|_M\le R+r$; the remaining case then will follow from the Bishop--Gromov inequality.
+In particular, the boundaries $\partial B(\tilde p,R)_{\RR^m}$ and $\partial B(\tilde q,r)_{\RR^m}$ intersect along an $(m-2)$-dimensional sphere $\tilde S$ (possibly degenerate to a point).
+
+Suppose $\tilde p_t$ divides the line segment $[\tilde p\tilde q]_{\RR^m}$ in ratio $t:(1-t)$.
+Similarly, let $p_t$ divide a minimizing geodesic $[pq]_M$ in the same ratio.
+Let $R_t$ be the distance from $\tilde p_t$ to $\tilde S$;
+so $R_0=R$ and $R_1=r$
+Show and use that
+\[
+\frac d{dt}\vol[B(p,R)_M\setminus B(p_t,R_t)_M
+\le
+\frac d{dt}\vol[B(\tilde p,R)_{\RR^m}\setminus B(\tilde q,r)_{\RR^m}]
+\]
+almost everywhere.
+\qeds
+
+The problem raised from a discussion with AI (GPT-6.3 Astra), and
+it is inspired by a claim of Guoyi Xu \cite[Lemma 2.1]{xu2026}.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \parbf{Flat coordinate planes.}

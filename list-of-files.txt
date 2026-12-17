@@ -3,6 +3,7 @@ list-of-files.txt
 problems.tex
 problems.bbl
 problems.sty
+acts.sty
 library.bib
 curves.tex
 asy/gutter.eps
@@ -90,6 +91,10 @@ mppics/pic-902.mps
 mppics/pic-903.mps
 mppics/pic-905.mps
 mppics/pic-907.mps
+mppics/pic-120.mps
+mppics/pic-125.mps
+mppics/pic-222.mps
+mppics/pic-800.mps
 problems.ind
 lib/post1222167.html
 pics/by-sa.pdf
