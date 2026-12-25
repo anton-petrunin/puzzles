@@ -314,6 +314,15 @@ that is, for any $x_1,\ldots,x_n\z\in X$ there is $z\in X$ such that
 
 \end{pr}
 
+\subsection*{Arc-chord ratio}
+
+\begin{pr}
+Suppose that every closed curve of length $\ell$ in a length-metric space $X$
+has a geodesic chord of length at most $\ell/5$ that divides the curve into two arcs of equal length.
+Show that $5$ can be replaced by $6$.
+\end{pr}
+
+
 \section*{Semisolutions}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -980,3 +989,27 @@ in fact, it is uniquely defined.
 Prove the last statement.
 \end{pr}
 
+\parbf{Arc-chord ratio.}
+Choose a 1-Lipschitz map $s\colon X\to \RR^2$.
+
+Given a closed rectifiable curve $\gamma$ in $X$, denote by $F_\gamma$ the set of points $p\in \RR^2$ such that $s\circ\gamma$ has nonzero winding number with resect $p$.
+Let
+\[K=\sup_\gamma\left\{\,\frac{\area F_\gamma}{(\length \gamma)^2}\,\right\}.\]
+By the isoperimetric inequality, $K$ is finite.
+
+Choose a closed rectifiable curve $\gamma$.
+Split it by a short geodesic chord into two closed curves $\gamma_1$ and $\gamma_2$.
+Note that $F_\gamma\subset F_{\gamma_1}\cup F_{\gamma_2}$.
+Conclude that $K\le 2\cdot (\tfrac 7{10})^2\cdot K$ and hence $K=0$.
+
+Fix a closed rectifiable curve $\gamma$ in $X$;
+denote by $\ell$ its length.
+Subdivide $\gamma$ into three arcs $\alpha_1$, $\alpha_2$, and $\alpha_3$.
+Apply the statement above to the map $s\colon x\mapsto \tfrac12\cdot(\dist_{\alpha_1} x,\dist_{\alpha_2} x)$ and conclude that the arcs $\alpha_1$, $\alpha_2$, and $\alpha_3$ have a common point.%
+\footnote{Notice similarity with the construction in Besicovitch inequality
+\pageref{Besicovitch inequality}.}
+
+Deduce that $\gamma$ contains a loop of length in the interval $[\tfrac\ell3,\tfrac\ell2]$ and finish the proof.\qeds
+
+The problem arose from a discussion with AI (GPT-6.3 Astra), and it is inspired by a arguments of Stefan Wenger \cite[§~1.1.]{wenger2008} and Nima Hoda \cite[4.5 and 5.4]{hoda2022}.
+A tripod (three unit segments glued at their left endpoints) gives an example of space where $6$ cannot be exchanged to $7$.
