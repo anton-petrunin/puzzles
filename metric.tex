@@ -317,7 +317,7 @@ that is, for any $x_1,\ldots,x_n\z\in X$ there is $z\in X$ such that
 \subsection*{Arc-chord ratio}
 
 \begin{pr}
-Suppose that every closed curve $\gamma$ in a length-metric space $X$ can be divided into two arcs of equal length with the distance at most $\tfrac15\cdot\length\gamma$ between their endpoints.
+Suppose that every closed rectifiable curve $\gamma$ in a length-metric space $X$ can be divided into two arcs of equal length whose endpoints are at distance at most $\tfrac15\cdot\length\gamma$ from each other.
 Show that $\tfrac15$ can be replaced by $\tfrac16$.
 \end{pr}
 
@@ -993,22 +993,22 @@ Choose a 1-Lipschitz map $s\colon X\to \RR^2$.
 
 Given a closed rectifiable curve $\gamma$ in $X$, denote by $F_\gamma$ the set of points $p\in \RR^2$ such that $s\circ\gamma$ has nonzero winding number about $p$.
 Let
-\[K=\sup_\gamma\left\{\,\frac{\area F_\gamma}{(\length \gamma)^2}\,\right\}.\]
+\[K=\sup\set{\,\frac{\area F_\gamma}{(\length \gamma)^2}}{\length\gamma>0}.\]
 By the isoperimetric inequality, $K$ is finite.
 
 Choose a closed rectifiable curve $\gamma$.
-Split it into two arcs given in the assumption and close them by short curve between the endpoints.
-We can get two closed curves $\gamma_1$ and $\gamma_2$; each with length at most $(\tfrac12+\tfrac15+\varepsilon)\cdot\length\gamma$ for a given $\eps>0$.
+
+Split it as in the assumption; let us close both arcs by the same curve $\chi$ of length at most $(\tfrac15+\eps)\cdot\length\gamma$ for a given $\eps>0$.
+Denote the resulting closed curves by $\gamma_1$ and $\gamma_2$.
 Note that $F_\gamma\subset F_{\gamma_1}\cup F_{\gamma_2}\cup s(\chi)$.
 Conclude that $K\le 2\cdot (\tfrac 7{10})^2\cdot K$ and hence $K=0$.
 
-Fix a closed rectifiable curve $\gamma$ in $X$;
-denote by $\ell$ its length.
-Subdivide $\gamma$ into three arcs $\alpha_1$, $\alpha_2$, and $\alpha_3$.
+Fix a closed rectifiable curve $\gamma$ in $X$; denote by $\ell$ its length.
+Subdivide $\gamma$ into three arcs $\alpha_1$, $\alpha_2$, and $\alpha_3$ of equal length.
 Apply the statement above to the map $s\colon x\mapsto \tfrac12\cdot(\dist_{\alpha_1} x,\dist_{\alpha_2} x)$ and conclude that the arcs $\alpha_1$, $\alpha_2$, and $\alpha_3$ have a common point.%
-\footnote{Notice the similarity with the proof of the Besicovitch inequality on page~\pageref{Besicovitch inequality}.}
+\footnote{Notice the similarity with the proof of the Besicovitch inequality on pages~\pageref{Besicovitch inequality} and \pageref{Besicovitch inequality:sol}.}
 
 Deduce that $\gamma$ contains a loop of length in the interval $[\tfrac\ell3,\tfrac\ell2]$ and finish the proof.\qeds
 
 The problem arose from a discussion with AI (GPT-6.3 Astra), and it is inspired by arguments of Stefan Wenger \cite[§~1.1]{wenger2008} and Nima Hoda \cite[4.5 and 5.4]{hoda2022}.
-A tripod (three unit segments glued at their left endpoints) gives example of a space where $6$ cannot be exchanged to $7$.
+A tripod (three unit segments glued at their left endpoints) shows that the constant $\tfrac16$ is optimal.
