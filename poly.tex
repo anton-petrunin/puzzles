@@ -197,6 +197,18 @@ Of course, Cavalieri-congruent bodies have the same volume.
 Show that any two simplices of the same volume are Cavalieri-congruent.
 \end{pr}
 
+\subsection*{Lipschitz retraction\thm}\label{Lipschitz retraction}
+
+\begin{pr}
+Show that for every large integer $n$, one can choose a union $K$ of faces of a regular $n$-simplex $\Delta$
+such that there is a Lipschitz retraction $\Delta\to K$,
+but there is no $10^{10^n}\!\!$-Lipschitz retraction $\Delta\to K$.
+\end{pr}
+
+It will be difficult to solve the problem without the following theorem of Sergei Novikov:
+\textit{it is algorithmically undecidable whether a given finite simplicial complex is contractible};
+a proof is given in the appendix of \cite{tancer2015}.
+
 
 \section*{Semisolutions}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -718,3 +730,12 @@ With a bit more work, one can position the simplices so that, for any $k$, their
 In this case, $L$ is represented by an upper triangular matrix with units on the diagonal.
 Of course, the same holds for any pair of affine-equivalent bodies of equal volume.
 
+\parbf{Lipschitz retraction.}
+Observe that $K$ is contractible if and only if there is a Lipschitz retraction $\Delta\to K$.
+
+Assume that all such $K$ admit a $10^{10^n}\!\!$-Lipschitz retraction $\Delta\to K$.
+Come up with an algorthim desiding that a given subcomplex of $\Delta$ is contractible
+and arrive at a contradiction with Novikov's theorem.
+\qeds
+
+The problem arose from a discussion with AI (GPT-6.3 Astra), and it is inspired by several results of Alexander Nabutovsky \cite{nabutovsky1989,nabutovsky1996,nabutovsky-Disconnectedness}.
