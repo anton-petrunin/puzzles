@@ -2274,7 +2274,7 @@ z.z=(0,.7)*u;
 z.x=z.z rotated 120;
 z.y=z.z rotated -120;
 
-z.zscale=(2.8,-.1);
+z.zscale=(2.8,0);
 
 z.zz=z.z zscaled z.zscale;
 z.yy=z.y zscaled z.zscale;
